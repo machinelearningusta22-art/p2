@@ -7,11 +7,11 @@ import numpy as np
 from matplotlib.colors import LinearSegmentedColormap, PowerNorm 
 
 st.set_page_config(
-    page_title="App 3 - homicidios",
+    page_title="Proyecto 3",
 )
 
 
-st.title("App 3 - Homicidios")
+st.title("Proyecto 3")
 
 
 data = pd.read_csv("datos3.csv")
